@@ -14,27 +14,17 @@ namespace ConsoleApp12.Modles
         {
 
             #region
-           using (var context = new ApplicationDbContext())
-            {
-                context.Database.EnsureCreated();
-                context.SaveChanges();
-            }
+           //using (var context = new ApplicationDbContext())
+           // {
+           //     context.Database.EnsureCreated();
+           //     context.SaveChanges();
+           // }
 
 
             #endregion
 
 
-            #region
-            #endregion
-           #region
-            #endregion
-
-
-
-
-            #region
-            #endregion
-
+     
         }
     }
 }
